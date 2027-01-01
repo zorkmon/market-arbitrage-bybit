@@ -1,0 +1,14 @@
+{
+  "execute": false,
+  "dry_run": true,
+  "scanner_only": true,
+  "paper_execution_enabled": true,
+  "max_opportunity_age_ms": 5000,
+  "max_book_age_ms": 3000,
+  "max_book_skew_ms": 1000,
+  "max_trade_amount": 1000,
+  "min_profit_percent": 0.5,
+  "fee_percent": 0.1,
+  "slippage_budget_percent": 0.325,
+  "quantity_buffer_percent": 5.0
+}

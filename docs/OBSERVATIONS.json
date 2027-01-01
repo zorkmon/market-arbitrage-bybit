@@ -1,0 +1,19 @@
+{
+  "scope": "Genuine live-public-data unchanged local baseline; not a benchmark of candidate",
+  "eligible_spot_markets": 444,
+  "subscribed_pairs": 151,
+  "directed_triangles": 166,
+  "route_classes": {
+    "stablecoin": 140,
+    "default": 26
+  },
+  "observed_evaluations": 750652,
+  "observed_seconds": 1155.0,
+  "average_evaluations_per_second": 649.915,
+  "hourly_equivalent_not_measured_hour": 2339695,
+  "daily_projection_not_measured_day": 56152669,
+  "weekly_projection_not_measured_week": 393068684,
+  "orders_submitted": 0,
+  "profitable_opportunities_established": false,
+  "uptime_claim": "No independently established continuous multi-week uptime percentage"
+}

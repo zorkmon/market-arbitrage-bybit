@@ -1,0 +1,234 @@
+{
+
+  "environment": "live",
+
+  "test_duration_seconds": 604800,
+
+  "status_log_interval_seconds": 15,
+
+  "base_currency": "USDT",
+
+  "symbols": [
+
+    "USDT"
+
+  ],
+
+  "trade_amount": 1000.0,
+
+  "minimum_net_profit_usdt": "AUTO",
+
+  "advanced_rest_depth_fallback_enabled": true,
+
+  "rest_recheck_any_websocket_failure": true,
+
+  "rest_execution_confirmation_required": true,
+
+  "rest_execution_max_book_age_ms": 3000,
+
+  "rest_execution_max_book_skew_ms": 1000,
+
+  "scanner_handoff_freshness_blocking": false,
+
+  "rest_depth_fallback_stages": [
+
+    1000
+
+  ],
+
+  "rest_depth_fallback_max_concurrent_requests": 3,
+
+  "rest_depth_fallback_local_weight_per_minute": 60,
+
+  "rest_depth_fallback_ip_headroom_percent": 70,
+
+  "rest_depth_fallback_global_cooldown_seconds": 0,
+
+  "rest_depth_fallback_max_candidates_per_sweep": 3,
+
+  "rest_depth_fallback_triangle_cooldown_seconds": 60,
+
+  "rest_depth_fallback_request_timeout_seconds": 3,
+
+  "rest_depth_fallback_state_file": "state/rest_depth_fallback_state.json",
+
+  "asset_class_priority": [
+
+    "commodity",
+
+    "stablecoin"
+
+  ],
+
+  "asset_classes": {
+
+    "commodity": [
+
+      "PAXG",
+
+      "XAUT"
+
+    ],
+
+    "stablecoin": [
+
+      "USDC",
+
+      "FDUSD",
+
+      "TUSD",
+
+      "DAI",
+
+      "USD1",
+
+      "USDE",
+
+      "RLUSD"
+
+    ]
+
+  },
+
+  "trade_limits": {
+
+    "default": {
+
+      "minimum_trade_amount_usdt": 100.0,
+
+      "maximum_trade_amount_usdt": 1000.0
+
+    },
+
+    "commodity": {
+
+      "minimum_trade_amount_usdt": 25.0,
+
+      "maximum_trade_amount_usdt": 250.0
+
+    },
+
+    "stablecoin": {
+
+      "minimum_trade_amount_usdt": 100.0,
+
+      "maximum_trade_amount_usdt": 1000.0
+
+    }
+
+  },
+
+  "symbol_trade_limit_overrides": {},
+
+  "min_profit_percent": 0.5,
+
+  "fee_percent": 0.1,
+
+  "slippage_budget_fraction_of_target": 0.65,
+
+  "slippage_budget_cap_percent": 0.6,
+
+  "quantity_safety_buffer_percent": 5.0,
+
+  "websocket_depth_levels": 1000,
+
+  "subscription_batch_size": 100,
+
+  "subscription_message_interval_seconds": 0.3,
+
+  "max_data_age_seconds": 20.0,
+
+  "handoff_max_book_age_ms": 3000,
+
+  "handoff_max_book_skew_ms": 1000,
+
+  "handoff_rejection_log_cooldown_seconds": 60,
+
+  "stale_book_ratio_for_refresh": 0.4,
+
+  "websocket_preventive_maintenance_interval_seconds": 3600,
+
+  "websocket_preventive_stale_ratio_for_full_recovery": 0.1,
+
+  "evaluation_interval_seconds": 0.25,
+
+  "reconnect_delay_seconds": 3.0,
+
+  "log_retention_days": 14,
+
+  "log_file": "logs/ws_price_qty_sanity.log",
+
+  "opportunity_log_file": "logs/ws_arbitrage_opportunities.log",
+
+  "near_opportunity_log_file": "logs/ws_best_below_target.log",
+
+  "opportunity_outbox_dir": "outbox",
+
+  "exchange": "bybit",
+
+  "execute": false,
+
+  "dry_run": true,
+
+  "scanner_only": true,
+
+  "discover_all_spot_assets": true,
+
+  "fee_assumption": "User-confirmed regular crypto spot taker 0.10% per leg; no MNT discount; fiat and special zones excluded",
+
+  "scanner_state_interval_seconds": 3,
+
+  "transaction_audit_max_bytes": 10000000,
+
+  "audit_log_file": "logs/scanner_audit.log",
+
+  "audit_triangle_sample_count": 5,
+
+  "paper_bridge_enabled": false,
+
+  "execution_transport_mode": "websocket",
+
+  "scanner_rest_rescue_mode": "executor_direct",
+
+  "execution_agent_ws_urls": [
+
+    "ws://127.0.0.1:8865",
+
+    "ws://127.0.0.1:8866"
+
+  ],
+
+  "execution_heartbeat_interval_seconds": 10,
+
+  "execution_heartbeat_timeout_seconds": 30,
+
+  "execution_ack_timeout_seconds": 0.25,
+
+  "execution_message_ttl_ms": 1000,
+
+  "execution_rest_ip_weight_per_minute": 60,
+
+  "execution_rest_weight_per_opportunity": 3,
+
+  "execution_rest_weight_window_seconds": 60,
+
+  "execution_reconnect_delay_seconds": 0.5,
+
+  "execution_startup_ready_timeout_seconds": 10,
+
+  "execution_test_timeout_seconds": 1,
+
+  "execution_route_state_file": "state/execution_agent_routes.jsonl",
+
+  "depth20_recovery_update_timeout_seconds": 5,
+
+  "depth20_recovery_retry_initial_seconds": 60,
+
+  "depth20_recovery_retry_max_seconds": 300,
+
+  "depth20_maintenance_interval_seconds": 20,
+
+  "gate2_depth_max_age_ms": 1000
+
+}
+

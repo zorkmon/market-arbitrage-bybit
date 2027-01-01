@@ -1,0 +1,27 @@
+[Unit]
+Description=Bybit public scanner and integrated paper bridge (orders disabled)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+SendSIGKILL=no
+User=bybit
+Group=bybit
+WorkingDirectory=/opt/market-arbitrage/current
+ExecStart=/opt/market-arbitrage/venv/bin/python /opt/market-arbitrage/current/src/bybit_ws_sanity_v0_2/bybit_scanner.py
+Restart=always
+RestartSec=10
+Nice=10
+CPUQuota=60%
+MemoryHigh=250M
+MemoryMax=300M
+TasksMax=64
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/market-arbitrage/shared
+Environment=PYTHONDONTWRITEBYTECODE=1
+
+[Install]
+WantedBy=multi-user.target

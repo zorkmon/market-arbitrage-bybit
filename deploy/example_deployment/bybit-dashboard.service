@@ -1,0 +1,30 @@
+[Unit]
+Description=Bybit dry-run dashboard behind authenticated Caddy
+After=network-online.target bybit-scanner.service
+
+[Service]
+SendSIGKILL=no
+User=bybit
+Group=bybit
+WorkingDirectory=/opt/market-arbitrage/current
+ExecStart=/opt/market-arbitrage/venv/bin/python /opt/market-arbitrage/current/src/arbitrage_dashboard_v0_1/bybit_dashboard.py
+Environment=ARBITRAGE_DASHBOARD_PORT=8091
+Environment=ARBITRAGE_DASHBOARD_ROOT_PATH=/arbitrage_bybit
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=BYBIT_PRODUCTION=1
+EnvironmentFile=/opt/market-arbitrage/shared/dashboard.env
+Restart=on-failure
+RestartSec=10
+Nice=10
+CPUQuota=20%
+MemoryHigh=160M
+MemoryMax=200M
+TasksMax=64
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/market-arbitrage/shared
+
+[Install]
+WantedBy=multi-user.target

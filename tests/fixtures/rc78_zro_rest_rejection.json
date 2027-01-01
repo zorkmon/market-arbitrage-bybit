@@ -1,0 +1,37 @@
+{
+  "opportunity_id": "synthetic-incomplete-leg-regression",
+  "outcome": {
+    "legs": [
+      {
+        "symbol": "AAAUSDT",
+        "result": "PASS",
+        "input": {
+          "quantity": 1000
+        },
+        "net_output": {
+          "quantity": 200
+        },
+        "asset_in": "USDT",
+        "asset_out": "AAA"
+      },
+      {
+        "symbol": "AAABBB",
+        "result": "FAIL",
+        "input": {
+          "quantity": 200
+        },
+        "net_output": {
+          "quantity": 30
+        },
+        "asset_in": "AAA",
+        "asset_out": "BBB"
+      },
+      {
+        "symbol": "BBBUSDT",
+        "result": "NOT_EVALUATED",
+        "asset_in": "BBB",
+        "asset_out": "USDT"
+      }
+    ]
+  }
+}

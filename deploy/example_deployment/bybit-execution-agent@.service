@@ -1,0 +1,27 @@
+[Unit]
+Description=Bybit execution agent %i (final REST validation, orders blocked)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+SendSIGKILL=no
+User=bybit
+Group=bybit
+WorkingDirectory=/opt/market-arbitrage/current
+ExecStart=/opt/market-arbitrage/.venv/bin/python /opt/market-arbitrage/current/src/bybit_execution_agent_v0_2/execution_agent.py --agent-id %i
+Restart=always
+RestartSec=10
+Nice=10
+CPUQuota=15%
+MemoryHigh=90M
+MemoryMax=120M
+TasksMax=32
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/market-arbitrage/shared
+Environment=PYTHONDONTWRITEBYTECODE=1
+
+[Install]
+WantedBy=multi-user.target
