@@ -98,6 +98,21 @@ fabricated records. No private account balances or actual trades are shown.
 ![Genuine baseline dashboard](docs/assets/dashboard-baseline.png)
 ![Genuine baseline performance page](docs/assets/performance-baseline.png)
 
+### Route evaluation and diagnostic logs
+
+Additional genuine screenshots supplied by the project owner show the live
+route table and the scanner's diagnostic view. Negative percentages are projected
+route calculations, not executed trading losses. `TP NOT MET` records a rejected
+profit threshold; REST stages that were not called are shown explicitly.
+
+![Live Bybit route evaluations and selected evaluation detail](docs/assets/route-evaluations.png)
+
+The technical-log view exposes feed-message counts, cumulative evaluations and
+below-target decisions for diagnosis. It is a point-in-time observation, not a
+claim that every order book was available or that an order was executed.
+
+![Scanner diagnostic logs and evaluation counters](docs/assets/scanner-technical-logs.png)
+
 ## Installation and configuration
 
 Python 3.11+ is required. The original application uses `websockets` and `nicegui`;

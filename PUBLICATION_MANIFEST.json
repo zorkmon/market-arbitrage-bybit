@@ -72,6 +72,16 @@
       "sha256": "3ebb1e5ec94b366883c04e23efe96c2aeaf8694117a47de1c5b0bdd5bf996e6e"
     },
     {
+      "path": "docs/assets/route-evaluations.png",
+      "bytes": 306868,
+      "sha256": "8f9741b7a625cb15fbb9fabdc63df1096896835daed9763fcc58f9bc9f8ed8e4"
+    },
+    {
+      "path": "docs/assets/scanner-technical-logs.png",
+      "bytes": 91647,
+      "sha256": "132b123b1bfe1cb7f1069e0c351ad5011a61fff4dfec294b4d4369cf1504d8bc"
+    },
+    {
       "path": "docs/DEPENDENCIES.md",
       "bytes": 2694,
       "sha256": "8c109f280dca8c187a2f48c3476122264b807361f1f074f3d87ca30864cd1e93"
@@ -98,8 +108,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9333,
-      "sha256": "579d1c6f25250597124067e0663c8d3bb4c711581a983bf654a18402bfde44d7"
+      "bytes": 10125,
+      "sha256": "8d38433fd41daf8d9cd27cf31f06239a07d6c24615332e098c1ae7b1e9604f44"
     },
     {
       "path": "requirements-lock.txt",
